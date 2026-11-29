@@ -1,0 +1,199 @@
+{
+  "id": 1,
+  "name": "Level 1",
+  "grid": {
+    "tileSize": 48,
+    "rows": [
+      "111111111111111",
+      "100000010000001",
+      "101110010111101",
+      "101000000100001",
+      "101011110101101",
+      "100010000001001",
+      "111010111111101",
+      "100010100000001",
+      "101110101111101",
+      "100000100000001",
+      "111111111111111"
+    ]
+  },
+  "workshop": {
+    "row": 0,
+    "column": 1
+  },
+  "availableGiftShapes": [
+    "rectangular-prism",
+    "cube",
+    "cylinder",
+    "heart-box"
+  ],
+  "houses": [
+    {
+      "row": 1,
+      "column": 7,
+      "spec": {
+        "type": "color",
+        "color": "green"
+      }
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "spec": {
+        "type": "shape",
+        "shape": "rectangular-prism"
+      }
+    },
+    {
+      "row": 5,
+      "column": 11,
+      "spec": {
+        "type": "exact",
+        "color": "red",
+        "shape": "rectangular-prism"
+      }
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "spec": {
+        "type": "color",
+        "color": "yellow"
+      }
+    },
+    {
+      "row": 9,
+      "column": 6,
+      "spec": {
+        "type": "shape",
+        "shape": "cube"
+      }
+    }
+  ],
+  "grinch": {
+    "speed": 90,
+    "collisionRadius": 15,
+    "patrolRoute": [
+      {
+        "row": 9,
+        "column": 5
+      },
+      {
+        "row": 9,
+        "column": 1
+      },
+      {
+        "row": 7,
+        "column": 1
+      },
+      {
+        "row": 7,
+        "column": 3
+      },
+      {
+        "row": 5,
+        "column": 3
+      },
+      {
+        "row": 5,
+        "column": 1
+      },
+      {
+        "row": 1,
+        "column": 1
+      },
+      {
+        "row": 1,
+        "column": 5
+      },
+      {
+        "row": 3,
+        "column": 5
+      },
+      {
+        "row": 3,
+        "column": 8
+      },
+      {
+        "row": 1,
+        "column": 8
+      },
+      {
+        "row": 1,
+        "column": 13
+      },
+      {
+        "row": 3,
+        "column": 13
+      },
+      {
+        "row": 3,
+        "column": 10
+      },
+      {
+        "row": 5,
+        "column": 10
+      },
+      {
+        "row": 5,
+        "column": 5
+      }
+    ],
+    "trapPlanting": {
+      "intervalSeconds": 45,
+      "durationSeconds": {
+        "min": 3,
+        "max": 5
+      },
+      "availableTypes": [
+        "eggnog",
+        "ice-slip",
+        "frost-freeze",
+        "lump-of-coal"
+      ]
+    }
+  },
+  "rules": {
+    "startingLives": 3,
+    "bagCapacity": {
+      "base": 4,
+      "max": 9
+    },
+    "durationSeconds": 300,
+    "powerups": {
+      "spawnIntervalSeconds": 30,
+      "despawnSeconds": 20,
+      "availableTypes": [
+        "bag-space",
+        "morphing-gift",
+        "grinch-pause",
+        "reindeer-boost"
+      ]
+    },
+    "effects": {
+      "grinchPauseSeconds": 10,
+      "reindeerBoostSeconds": 30,
+      "eggnogSeconds": 25,
+      "frostFreezeSeconds": 3
+    }
+  },
+  "scoring": {
+    "correctGiftScore": 100,
+    "wrongGiftRoll": {
+      "min": -100,
+      "max": 25
+    },
+    "matchingCriterionBonus": 50,
+    "timeBonusStepSeconds": 30,
+    "timeBonusStepScore": 10,
+    "passScorePerHouse": 75
+  },
+  "appearance": {
+    "nightBackground": "#000b2b",
+    "dayBackground": "#4f6ab8",
+    "nightCity": "#000a29",
+    "dayCity": "#000a29",
+    "cityLight": "#ffd166",
+    "mazeBackground": "#d8c291"
+  }
+}

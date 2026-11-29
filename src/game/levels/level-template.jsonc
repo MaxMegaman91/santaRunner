@@ -1,0 +1,95 @@
+{
+  // Save a copy as level<number>.json; level JSON files are loaded automatically.
+  // Use a unique numeric id and pass it as { levelId: id } when starting the Game scene.
+  "id": 2,
+  "name": "Level 2",
+  "grid": {
+    // All rows must have the same number of characters. 1 = wall, 0 = walkable.
+    "tileSize": 48,
+    "rows": [
+      "11111",
+      "10001",
+      "10101",
+      "10001",
+      "11111"
+    ]
+  },
+  "workshop": {
+    // Place the workshop on a wall cell adjacent to at least one walkable cell.
+    "row": 0,
+    "column": 1
+  },
+  // Gift colors are shared globally (red, blue, green, yellow); do not add them per level.
+  // Shapes must already be registered in the shared game asset catalog.
+  "availableGiftShapes": ["rectangular-prism", "cube", "cylinder", "heart-box"],
+  "houses": [
+    {
+      // House positions must be wall cells. Request criteria can be color, shape, or both.
+      "row": 2,
+      "column": 2,
+      "spec": {
+        "type": "shape",
+        // Use one color or an array of acceptable color alternatives.
+        // "color": "green",
+        // "color": ["green", "red"],
+        "shape": "cube"
+      }
+    }
+  ],
+  "grinch": {
+    "speed": 90,
+    "collisionRadius": 15,
+    "patrolRoute": [
+      // Every waypoint must be a walkable cell.
+      { "row": 1, "column": 1 },
+      { "row": 1, "column": 3 }
+    ],
+    "trapPlanting": {
+      "intervalSeconds": 45,
+      "durationSeconds": {
+        "min": 3,
+        "max": 5
+      },
+      "availableTypes": ["eggnog", "ice-slip", "frost-freeze", "lump-of-coal"]
+    }
+  },
+  "rules": {
+    "startingLives": 3,
+    "bagCapacity": {
+      "base": 4,
+      "max": 9
+    },
+    "durationSeconds": 300,
+    "powerups": {
+      "spawnIntervalSeconds": 30,
+      "despawnSeconds": 20,
+      "availableTypes": ["bag-space", "morphing-gift", "grinch-pause", "reindeer-boost"]
+    },
+    "effects": {
+      "grinchPauseSeconds": 10,
+      "reindeerBoostSeconds": 30,
+      "eggnogSeconds": 25,
+      "frostFreezeSeconds": 3
+    }
+  },
+  "scoring": {
+    "correctGiftScore": 100,
+    "wrongGiftRoll": {
+      "min": -100,
+      "max": 25
+    },
+    "matchingCriterionBonus": 50,
+    "timeBonusStepSeconds": 30,
+    "timeBonusStepScore": 10,
+    "passScorePerHouse": 75
+  },
+  "appearance": {
+    "nightBackground": "#000b2b",
+    "dayBackground": "#4f6ab8",
+    "nightCity": "#000a29",
+    "dayCity": "#000a29",
+    "cityLight": "#ffd166",
+    // Solid sand-colored fill behind the maze, independent of the sky colors.
+    "mazeBackground": "#d8c291"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "id": 3,
+  "name": "Level 3",
+  "grid": {
+    "tileSize": 48,
+    "rows": [
+      "1111111111111111111",
+      "1000000000000000101",
+      "1100111011001010101",
+      "1000100000001000001",
+      "1011100010111011101",
+      "1000001000100000101",
+      "1000111000101100101",
+      "1000101010101000101",
+      "1010101010101010101",
+      "1000000000101000001",
+      "1111111111111111111"
+    ]
+  },
+  "workshop": {
+    "row": 0,
+    "column": 1
+  },
+  "availableGiftShapes": [
+    "rectangular-prism",
+    "cube",
+    "cylinder",
+    "heart-box"
+  ],
+  "houses": [
+    {
+      "row": 1,
+      "column": 16,
+      "spec": {
+        "type": "color",
+        "color": "blue"
+      }
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "spec": {
+        "type": "shape",
+        "shape": "heart-box"
+      }
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "spec": {
+        "type": "exact",
+        "color": "green",
+        "shape": "cube"
+      }
+    },
+    {
+      "row": 4,
+      "column": 11,
+      "spec": {
+        "type": "color",
+        "color": "yellow"
+      }
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "spec": {
+        "type": "shape",
+        "shape": "rectangular-prism"
+      }
+    },
+    {
+      "row": 6,
+      "column": 16,
+      "spec": {
+        "type": "exact",
+        "color": "blue",
+        "shape": "cylinder"
+      }
+    },
+    {
+      "row": 8,
+      "column": 10,
+      "spec": {
+        "type": "color",
+        "color": "green"
+      }
+    },
+    {
+      "row": 8,
+      "column": 14,
+      "spec": {
+        "type": "shape",
+        "shape": "cylinder"
+      }
+    }
+  ],
+  "grinch": {
+    "speed": 110,
+    "collisionRadius": 15,
+    "patrolRoute": [
+      {
+        "row": 9,
+        "column": 17
+      },
+      {
+        "row": 9,
+        "column": 13
+      },
+      {
+        "row": 7,
+        "column": 13
+      },
+      {
+        "row": 7,
+        "column": 14
+      },
+      {
+        "row": 6,
+        "column": 14
+      },
+      {
+        "row": 6,
+        "column": 15
+      },
+      {
+        "row": 5,
+        "column": 15
+      },
+      {
+        "row": 5,
+        "column": 11
+      },
+      {
+        "row": 9,
+        "column": 11
+      },
+      {
+        "row": 5,
+        "column": 11
+      },
+      {
+        "row": 5,
+        "column": 15
+      },
+      {
+        "row": 6,
+        "column": 15
+      },
+      {
+        "row": 6,
+        "column": 14
+      },
+      {
+        "row": 7,
+        "column": 14
+      },
+      {
+        "row": 7,
+        "column": 13
+      },
+      {
+        "row": 9,
+        "column": 13
+      },
+      {
+        "row": 9,
+        "column": 17
+      },
+      {
+        "row": 3,
+        "column": 17
+      },
+      {
+        "row": 3,
+        "column": 15
+      },
+      {
+        "row": 1,
+        "column": 15
+      },
+      {
+        "row": 1,
+        "column": 10
+      },
+      {
+        "row": 2,
+        "column": 10
+      },
+      {
+        "row": 2,
+        "column": 11
+      },
+      {
+        "row": 3,
+        "column": 11
+      },
+      {
+        "row": 3,
+        "column": 9
+      },
+      {
+        "row": 5,
+        "column": 9
+      },
+      {
+        "row": 5,
+        "column": 8
+      },
+      {
+        "row": 6,
+        "column": 8
+      },
+      {
+        "row": 6,
+        "column": 9
+      },
+      {
+        "row": 9,
+        "column": 9
+      },
+      {
+        "row": 9,
+        "column": 3
+      },
+      {
+        "row": 7,
+        "column": 3
+      },
+      {
+        "row": 7,
+        "column": 2
+      },
+      {
+        "row": 5,
+        "column": 2
+      },
+      {
+        "row": 5,
+        "column": 1
+      },
+      {
+        "row": 3,
+        "column": 1
+      },
+      {
+        "row": 3,
+        "column": 2
+      },
+      {
+        "row": 2,
+        "column": 2
+      },
+      {
+        "row": 2,
+        "column": 3
+      },
+      {
+        "row": 1,
+        "column": 3
+      },
+      {
+        "row": 1,
+        "column": 1
+      },
+      {
+        "row": 1,
+        "column": 3
+      },
+      {
+        "row": 2,
+        "column": 3
+      },
+      {
+        "row": 2,
+        "column": 2
+      },
+      {
+        "row": 3,
+        "column": 2
+      },
+      {
+        "row": 3,
+        "column": 1
+      },
+      {
+        "row": 5,
+        "column": 1
+      },
+      {
+        "row": 5,
+        "column": 2
+      },
+      {
+        "row": 7,
+        "column": 2
+      },
+      {
+        "row": 7,
+        "column": 3
+      },
+      {
+        "row": 9,
+        "column": 3
+      },
+      {
+        "row": 9,
+        "column": 9
+      },
+      {
+        "row": 6,
+        "column": 9
+      },
+      {
+        "row": 6,
+        "column": 8
+      },
+      {
+        "row": 5,
+        "column": 8
+      },
+      {
+        "row": 5,
+        "column": 9
+      },
+      {
+        "row": 3,
+        "column": 9
+      },
+      {
+        "row": 3,
+        "column": 11
+      },
+      {
+        "row": 2,
+        "column": 11
+      },
+      {
+        "row": 2,
+        "column": 10
+      },
+      {
+        "row": 1,
+        "column": 10
+      },
+      {
+        "row": 1,
+        "column": 15
+      },
+      {
+        "row": 3,
+        "column": 15
+      },
+      {
+        "row": 3,
+        "column": 17
+      }
+    ],
+    "trapPlanting": {
+      "intervalSeconds": 45,
+      "durationSeconds": {
+        "min": 3,
+        "max": 5
+      },
+      "availableTypes": [
+        "eggnog",
+        "ice-slip",
+        "frost-freeze",
+        "lump-of-coal"
+      ]
+    }
+  },
+  "rules": {
+    "startingLives": 3,
+    "bagCapacity": {
+      "base": 4,
+      "max": 9
+    },
+    "durationSeconds": 300,
+    "powerups": {
+      "spawnIntervalSeconds": 30,
+      "despawnSeconds": 20,
+      "availableTypes": [
+        "bag-space",
+        "morphing-gift",
+        "grinch-pause",
+        "reindeer-boost"
+      ]
+    },
+    "effects": {
+      "grinchPauseSeconds": 10,
+      "reindeerBoostSeconds": 30,
+      "eggnogSeconds": 25,
+      "frostFreezeSeconds": 3
+    }
+  },
+  "scoring": {
+    "correctGiftScore": 100,
+    "wrongGiftRoll": {
+      "min": -100,
+      "max": 25
+    },
+    "matchingCriterionBonus": 50,
+    "timeBonusStepSeconds": 30,
+    "timeBonusStepScore": 10,
+    "passScorePerHouse": 75
+  },
+  "appearance": {
+    "nightBackground": "#000b2b",
+    "dayBackground": "#4f6ab8",
+    "nightCity": "#000a29",
+    "dayCity": "#000a29",
+    "cityLight": "#ffd166",
+    "mazeBackground": "#d8c291"
+  }
+}
