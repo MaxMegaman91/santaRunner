@@ -18,16 +18,16 @@ export class Game extends Scene
     workshopColors = ['red', 'blue', 'green', 'yellow'];
     workshopShapes = [];
     powerupDefinitions = [
-        { key: 'bag-space', label: '+1 Bag Space', iconKey: 'powerup-bag-space', assetPath: '/assets/power_trap/1_bag_space.png', glyph: '+1', color: 0x2f6b4f },
-        { key: 'morphing-gift', label: 'Morphing Gift', iconKey: 'powerup-morphing-gift', assetPath: '/assets/power_trap/morphing_gift.png', glyph: 'M', color: 0x7b2cbf },
-        { key: 'grinch-pause', label: 'Grinch Pause', iconKey: 'powerup-grinch-pause', assetPath: '/assets/power_trap/grinch_pause.png', glyph: 'Z', color: 0x5b2c83 },
-        { key: 'reindeer-boost', label: 'Reindeer Boost', iconKey: 'powerup-reindeer-boost', assetPath: '/assets/power_trap/reindeer_boost.png', glyph: 'R', color: 0xb5651d }
+        { key: 'bag-space', label: '+1 Bag Space', iconKey: 'powerup-bag-space', assetPath: 'assets/power_trap/1_bag_space.png', glyph: '+1', color: 0x2f6b4f },
+        { key: 'morphing-gift', label: 'Morphing Gift', iconKey: 'powerup-morphing-gift', assetPath: 'assets/power_trap/morphing_gift.png', glyph: 'M', color: 0x7b2cbf },
+        { key: 'grinch-pause', label: 'Grinch Pause', iconKey: 'powerup-grinch-pause', assetPath: 'assets/power_trap/grinch_pause.png', glyph: 'Z', color: 0x5b2c83 },
+        { key: 'reindeer-boost', label: 'Reindeer Boost', iconKey: 'powerup-reindeer-boost', assetPath: 'assets/power_trap/reindeer_boost.png', glyph: 'R', color: 0xb5651d }
     ];
     trapDefinitions = [
-        { key: 'eggnog', label: 'Eggnog', iconKey: 'trap-eggnog', assetPath: '/assets/power_trap/eggnog.png', glyph: 'E', color: 0x8a5a24 },
-        { key: 'ice-slip', label: 'Ice Slip', iconKey: 'trap-ice-slip', assetPath: '/assets/power_trap/ice_puddle.png', glyph: 'I', color: 0x4ea8de },
-        { key: 'frost-freeze', label: 'Frost Freeze', iconKey: 'trap-frost-freeze', assetPath: '/assets/power_trap/frost_freeze.png', glyph: 'F', color: 0x6c9bd2 },
-        { key: 'lump-of-coal', label: 'Lump of Coal', iconKey: 'trap-lump-of-coal', assetPath: '/assets/power_trap/coal_lump.png', glyph: 'C', color: 0x333333 }
+        { key: 'eggnog', label: 'Eggnog', iconKey: 'trap-eggnog', assetPath: 'assets/power_trap/eggnog.png', glyph: 'E', color: 0x8a5a24 },
+        { key: 'ice-slip', label: 'Ice Slip', iconKey: 'trap-ice-slip', assetPath: 'assets/power_trap/ice_puddle.png', glyph: 'I', color: 0x4ea8de },
+        { key: 'frost-freeze', label: 'Frost Freeze', iconKey: 'trap-frost-freeze', assetPath: 'assets/power_trap/frost_freeze.png', glyph: 'F', color: 0x6c9bd2 },
+        { key: 'lump-of-coal', label: 'Lump of Coal', iconKey: 'trap-lump-of-coal', assetPath: 'assets/power_trap/coal_lump.png', glyph: 'C', color: 0x333333 }
     ];
     giftColors = ['red', 'blue', 'green', 'yellow'];
     giftShapes = {
@@ -138,12 +138,12 @@ export class Game extends Scene
 
     preload ()
     {
-        this.load.image('workshop', '/assets/workshop.png');
-        this.load.image('house-empty', '/assets/house_empty.png');
-        this.load.image('house-full', '/assets/house_full.png');
-        this.load.image('full-heart', '/assets/fullheart.png');
-        this.load.image('empty-heart', '/assets/emptyheart.png');
-        this.load.image('tutorial', '/assets/tutorial.png');
+        this.load.image('workshop', 'assets/workshop.png');
+        this.load.image('house-empty', 'assets/house_empty.png');
+        this.load.image('house-full', 'assets/house_full.png');
+        this.load.image('full-heart', 'assets/fullheart.png');
+        this.load.image('empty-heart', 'assets/emptyheart.png');
+        this.load.image('tutorial', 'assets/tutorial.png');
 
         for (const color of this.giftColors)
         {
@@ -152,7 +152,7 @@ export class Game extends Scene
                 const assetName = this.giftShapes[shape];
                 this.load.image(
                     `gift-${color}-${shape}`,
-                    `/assets/gifts/${color}_${assetName}.png`
+                    `assets/gifts/${color}_${assetName}.png`
                 );
             }
         }
@@ -163,7 +163,7 @@ export class Game extends Scene
             const filename = value === 'cube' || !(value in this.giftShapes)
                 ? `${value}_select`
                 : `select_${this.giftShapes[value]}`;
-            this.load.image(textureKey, `/assets/selection/${filename}.png`);
+            this.load.image(textureKey, `assets/selection/${filename}.png`);
         }
 
         for (const direction of this.movementDirections)
@@ -172,11 +172,11 @@ export class Game extends Scene
             {
                 this.load.image(
                     `santa-${direction}-${frame}`,
-                    `/assets/santa_movement/santa_${direction}_${frame}.png`
+                    `assets/santa_movement/santa_${direction}_${frame}.png`
                 );
                 this.load.image(
                     `grinch-${direction}-${frame}`,
-                    `/assets/grinch_movement/grinch_${direction}_${frame}.png`
+                    `assets/grinch_movement/grinch_${direction}_${frame}.png`
                 );
             }
         }
@@ -184,7 +184,7 @@ export class Game extends Scene
         {
             this.load.image(
                 `grinch-planting-${frame}`,
-                `/assets/grinch_movement/grinch_planting_${frame}.png`
+                `assets/grinch_movement/grinch_planting_${frame}.png`
             );
         }
 
